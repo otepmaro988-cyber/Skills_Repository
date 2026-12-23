@@ -1,5 +1,3 @@
-/plugin marketplace add blader/humanizer
-/plugin install humanizer@humanizer
 https://github.com/remotion-dev/remotion.git
 https://github.com/ManimCommunity/manim.git
 https://github.com/iart-ai/motion-skills.git
